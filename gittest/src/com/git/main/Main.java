@@ -11,5 +11,6 @@ public class Main {
 		new GitController().calc(a, b);
 		
 	}
+	
 
 }
